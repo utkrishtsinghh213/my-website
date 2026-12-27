@@ -21,4 +21,4 @@ Download this repository as a ZIP using **Code → Download ZIP**, extract it, a
 - Class selector `.quote` and ID selector `#headline`
 - Styled blockquotes, accessible links, and responsive mobile layout
 
-AI assisted with the website's code and wording.
+AI assisted with the website's code and wording about 30 percent help is done by AI
