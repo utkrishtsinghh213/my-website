@@ -1,19 +1,24 @@
 # Partner Profile — Curiosity with a Purpose
 
-A responsive editorial-style profile of Aima, written by Utkrisht Singh for The Stanford Daily Winter Tech Bootcamp, Homework 2.
+A responsive editorial profile of Aima by Utkrisht S. for The Stanford Daily Winter Tech Bootcamp, Homework 2.
+
+## Preview
+
+Download this repository as a ZIP using **Code → Download ZIP**, extract it, and open `index.html` in a browser. The site uses the linked external stylesheet and image files when they are available. It also includes an offline fallback, so opening only `index.html` still displays the full design and both illustrations.
 
 ## Files
 
-- `index.html`: the partner interview and page structure
-- `style.css`: the external stylesheet, typography, layout, colors and responsive rules
-- `healthcare-technology.jpg`: the original healthcare technology illustration
+- `index.html`: semantic article HTML and offline fallback
+- `style.css`: external stylesheet with typography, layout, colors, spacing, and responsive rules
+- `healthcare-technology.jpg`: original healthcare technology illustration
+- `digital-health.webp`: additional supplied healthcare illustration
 
-Open `index.html` in a browser to view the page. No installation or build step is needed.
+## Homework 2 requirements
 
-## CSS requirements demonstrated
-
-- Multiple colors defined in `:root`
-- Explicit `font-family` in `body`
-- Margin, padding and borders in both `.quote` and `.side-card`
+- External stylesheet linked in the document head
+- Multiple colors and an explicit font family
+- Margin, padding and border in both `.quote` and `.side-card`
 - Class selector `.quote` and ID selector `#headline`
-- Responsive design using media queries
+- Styled blockquotes, accessible links, and responsive mobile layout
+
+AI assisted with the website's code and wording.
