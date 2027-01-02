@@ -164,11 +164,35 @@ footer a { flex-shrink: 0; }
         </section>
       </aside>
     </article>
+    <section class="hw3-section" aria-labelledby="quiz-title">
+      <h2 id="quiz-title">How well do you know Aima?</h2>
+      <form id="partner-quiz">
+        <label for="guess">Which activity first helped Aima turn her technology interests into real projects?</label>
+        <div class="quiz-controls">
+          <input id="guess" name="guess" type="text" placeholder="Your answer" required>
+          <button type="submit">Check answer</button>
+        </div>
+        <p id="quiz-feedback" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+    <section class="hw3-section" aria-labelledby="daily-title">
+      <h2 id="daily-title">Latest from The Stanford Daily</h2>
+      <p id="headline-status" role="status" aria-live="polite">Loading the five newest headlines…</p>
+      <ul id="headlines"></ul>
+      <button id="refresh-headlines" type="button">Refresh headlines</button>
+      <p class="hw3-source">Source: <a href="https://stanforddaily.com/">The Stanford Daily</a>. Headline links open the original stories.</p>
+    </section>
+    <section class="hw3-section" aria-labelledby="next-title">
+      <h2 id="next-title">My next project</h2>
+      <p>Explore the first draft of my personal website and opportunity-finder project.</p>
+      <a class="hw3-link" href="about.html">About Utkrisht and the project plan →</a>
+    </section>
   </main>
   <footer>
     <div class="wrap">
       <a href="#top">Back to top ↑</a>
     </div>
   </footer>
+  <script src="script.js"></script>
 </body>
 </html>
