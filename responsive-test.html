@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Responsive layout checks | Homework 3</title>
+  <style>
+    * { box-sizing: border-box; }
+    body { margin: 0; padding: 20px; color: #202b2f; background: #faf8f3; font: 16px/1.5 system-ui,sans-serif; }
+    h1 { margin-top: 0; font-size: clamp(24px,4vw,32px); }
+    label { display: inline-block; padding: 8px 12px 8px 0; }
+    select { padding: 9px; font: inherit; }
+    iframe { display: block; width: 375px; height: 650px; border: 0; outline: 1px solid #963343; background: white; }
+    .preview { overflow: auto; padding: 2px; }
+    #checks { font-weight: 600; }
+  </style>
+</head>
+<body>
+  <h1>Responsive site preview</h1>
+  <p>Test both published pages at common viewport widths. This is a browser-based layout check, not a physical-device test.</p>
+  <p><a href="index.html">Partner profile</a> · <a href="about.html">About and project plan</a></p>
+  <label>Page <select id="page"><option value="index.html">Partner profile</option><option value="about.html">About</option></select></label>
+  <label>Viewport <select id="width"><option value="320">320px</option><option value="375" selected>375px</option><option value="600">600px</option><option value="768">768px</option><option value="1024">1024px</option></select></label>
+  <p id="checks" role="status" aria-live="polite">Loading preview…</p>
+  <div class="preview"><iframe id="preview" src="index.html" title="Site displayed at the selected viewport width"></iframe></div>
+  <script>
+    const page = document.getElementById('page');
+    const width = document.getElementById('width');
+    const preview = document.getElementById('preview');
+    const checks = document.getElementById('checks');
+    function inspectLayout() {
+      try {
+        const doc = preview.contentDocument;
+        const view = preview.contentWindow;
+        const root = doc.documentElement;
+        const overflow = root.scrollWidth > root.clientWidth + 1;
+        const media = view.matchMedia('(max-width: 600px)').matches;
+        const viewport = Boolean(doc.querySelector('meta[name="viewport"]'));
+        checks.textContent = 'Viewport: ' + view.innerWidth + 'px | 600px rule: ' + (media ? 'active' : 'inactive') + ' | viewport meta: ' + (viewport ? 'present' : 'missing') + ' | horizontal overflow: ' + (overflow ? 'detected' : 'none');
+      } catch { checks.textContent = 'Preview unavailable. Open the published pages directly.'; }
+    }
+    page.addEventListener('change', () => { checks.textContent = 'Loading preview…'; preview.src = page.value; });
+    width.addEventListener('change', () => { preview.style.width = width.value + 'px'; requestAnimationFrame(inspectLayout); });
+    preview.addEventListener('load', inspectLayout);
+  </script>
+</body>
+</html>
