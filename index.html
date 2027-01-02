@@ -182,6 +182,29 @@ footer a { flex-shrink: 0; }
       <button id="refresh-headlines" type="button">Refresh headlines</button>
       <p class="hw3-source">Source: <a href="https://stanforddaily.com/">The Stanford Daily</a>. Headline links open the original stories.</p>
     </section>
+    <section class="hw3-section" aria-labelledby="chart-title">
+      <p class="eyebrow">Data visualization exercise</p>
+      <h2 id="chart-title">Two of the five latest Daily headlines were dated Dec. 28</h2>
+      <p>This snapshot counts the article URL dates of the five most recent stories returned by The Stanford Daily API on January 2, 2027.</p>
+      <figure>
+        <table aria-label="A zero-based horizontal bar chart of the five stories by date" style="width:100%;border-collapse:collapse;font:14px/1.4 var(--sans)">
+          <thead><tr><th scope="col" style="text-align:left">Date (2026)</th><th scope="col" style="text-align:left">0 to 2 headlines</th><th scope="col" style="text-align:right">Count</th></tr></thead>
+          <tbody>
+          <tr><th scope="row" style="text-align:left;font-weight:normal;padding:3px 6px">Dec. 22</th><td style="width:60%;padding:3px 6px"><meter min="0" max="2" value="1" aria-label="1 headlines" style="width:100%;height:17px;accent-color:var(--accent)">1 of 2</meter></td><td style="text-align:right;padding:3px 6px">1</td></tr>
+          <tr><th scope="row" style="text-align:left;font-weight:normal;padding:3px 6px">Dec. 23</th><td style="width:60%;padding:3px 6px"><meter min="0" max="2" value="1" aria-label="1 headlines" style="width:100%;height:17px;accent-color:var(--accent)">1 of 2</meter></td><td style="text-align:right;padding:3px 6px">1</td></tr>
+          <tr><th scope="row" style="text-align:left;font-weight:normal;padding:3px 6px">Dec. 24</th><td style="width:60%;padding:3px 6px"><meter min="0" max="2" value="0" aria-label="0 headlines" style="width:100%;height:17px;accent-color:var(--accent)">0 of 2</meter></td><td style="text-align:right;padding:3px 6px">0</td></tr>
+          <tr><th scope="row" style="text-align:left;font-weight:normal;padding:3px 6px">Dec. 25</th><td style="width:60%;padding:3px 6px"><meter min="0" max="2" value="0" aria-label="0 headlines" style="width:100%;height:17px;accent-color:var(--accent)">0 of 2</meter></td><td style="text-align:right;padding:3px 6px">0</td></tr>
+          <tr><th scope="row" style="text-align:left;font-weight:normal;padding:3px 6px">Dec. 26</th><td style="width:60%;padding:3px 6px"><meter min="0" max="2" value="0" aria-label="0 headlines" style="width:100%;height:17px;accent-color:var(--accent)">0 of 2</meter></td><td style="text-align:right;padding:3px 6px">0</td></tr>
+          <tr><th scope="row" style="text-align:left;font-weight:normal;padding:3px 6px">Dec. 27</th><td style="width:60%;padding:3px 6px"><meter min="0" max="2" value="0" aria-label="0 headlines" style="width:100%;height:17px;accent-color:var(--accent)">0 of 2</meter></td><td style="text-align:right;padding:3px 6px">0</td></tr>
+          <tr><th scope="row" style="text-align:left;font-weight:normal;padding:3px 6px">Dec. 28</th><td style="width:60%;padding:3px 6px"><meter min="0" max="2" value="2" aria-label="2 headlines" style="width:100%;height:17px;accent-color:var(--accent)">2 of 2</meter></td><td style="text-align:right;padding:3px 6px">2</td></tr>
+          <tr><th scope="row" style="text-align:left;font-weight:normal;padding:3px 6px">Dec. 29</th><td style="width:60%;padding:3px 6px"><meter min="0" max="2" value="0" aria-label="0 headlines" style="width:100%;height:17px;accent-color:var(--accent)">0 of 2</meter></td><td style="text-align:right;padding:3px 6px">0</td></tr>
+          <tr><th scope="row" style="text-align:left;font-weight:normal;padding:3px 6px">Dec. 30</th><td style="width:60%;padding:3px 6px"><meter min="0" max="2" value="0" aria-label="0 headlines" style="width:100%;height:17px;accent-color:var(--accent)">0 of 2</meter></td><td style="text-align:right;padding:3px 6px">0</td></tr>
+          <tr><th scope="row" style="text-align:left;font-weight:normal;padding:3px 6px">Dec. 31</th><td style="width:60%;padding:3px 6px"><meter min="0" max="2" value="1" aria-label="1 headlines" style="width:100%;height:17px;accent-color:var(--accent)">1 of 2</meter></td><td style="text-align:right;padding:3px 6px">1</td></tr>
+          </tbody>
+        </table>
+        <figcaption>All dates from the earliest to the latest story in this sample are shown. A zero means none of these five headlines, not necessarily zero articles published by The Daily that day. Source: <a href="https://stanforddaily.com/wp-json/wp/v2/posts?per_page=5">The Stanford Daily public WordPress API</a> (retrieved Jan. 2, 2027).</figcaption>
+      </figure>
+    </section>
     <section class="hw3-section" aria-labelledby="next-title">
       <h2 id="next-title">My next project</h2>
       <p>Explore the first draft of my personal website and opportunity-finder project.</p>
