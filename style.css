@@ -130,3 +130,34 @@ button:focus-visible, input:focus-visible { outline: 3px solid var(--accent); ou
   .about-grid { grid-template-columns: 1fr; gap: 12px; }
   .about-grid > section { padding: 18px; }
 }
+
+/* Final HW3 polish: readable progress, touch targets, and visual hierarchy. */
+[hidden] { display: none !important; }
+nav { flex-wrap: wrap; gap: 10px 20px; }
+nav a { min-height: 44px; display: inline-flex; align-items: center; }
+.hw3-section { overflow-wrap: anywhere; }
+.hw3-section .quiz-progress { color: var(--accent-deep); font: 700 13px/1.45 var(--sans); margin: 4px 0 16px; }
+#partner-quiz label { font-weight: 700; }
+.quiz-controls input { min-height: 46px; }
+.hw3-section button, .about-page button { min-height: 44px; }
+.hw3-section button:disabled { cursor: not-allowed; }
+.quiz-actions { display: flex; flex-wrap: wrap; gap: 10px; }
+.quiz-actions button:last-child { border: 1px solid var(--accent-deep); color: var(--accent-deep); background: transparent; }
+.quiz-actions button:last-child:hover { background: var(--soft); }
+#quiz-feedback:not(:empty) { padding: 12px 16px; border-radius: 5px; background: var(--soft); }
+#quiz-feedback.quiz-correct { background: #e8f2e9; }
+#headline-status { color: var(--muted); font: 14px/1.6 var(--sans); }
+#headlines { list-style: none; padding: 0; margin: 16px 0 22px; }
+#headlines li { border-top: 1px solid var(--line); padding: 14px 0; }
+#headlines li:last-child { border-bottom: 1px solid var(--line); }
+#headlines a { display: inline-block; font-weight: 700; }
+.hw3-section table th, .hw3-section table td { padding-block: 6px !important; border-bottom: 1px solid var(--line); }
+.hw3-section meter::-webkit-meter-bar { background: #eee7e3; border: 0; border-radius: 3px; }
+.hw3-section meter::-webkit-meter-optimum-value { background: var(--accent); border-radius: 3px; }
+.hw3-section meter::-moz-meter-bar { background: var(--accent); border-radius: 3px; }
+@media (max-width: 600px) {
+  nav { gap: 0 16px; }
+  .quiz-actions > button { flex: 1 1 130px; }
+  .hw3-section table { font-size: 12px !important; }
+  .hw3-section table th, .hw3-section table td { padding-inline: 3px !important; }
+}
