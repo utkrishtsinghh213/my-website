@@ -38,3 +38,21 @@ Open `index.html` or visit the [GitHub Pages website](https://utkrishtsinghh213.
 ### AI assistance
 
 The Homework 3 implementation was substantially generated and edited with ChatGPT, using the existing partner profile and Utkrisht's personal-site proposal as the starting point. The Homework 2 AI assistance note above refers to that earlier assignment.
+
+
+### Homework 3 grading checklist
+
+| Requirement | Evidence in this repository |
+| --- | --- |
+| JavaScript linked and working (2 pts) | Both pages load the shared script.js before the closing body tag. |
+| Event listener changes the page (3 pts) | Three-question quiz with answer feedback, progress, next and restart; headlines refresh; About disclosure. |
+| Responsive design (3 pts) | Viewport meta tags and a 600px CSS breakpoint; stacked controls and a one-column About layout. |
+| Uploaded with clear commits (2 pts) | Changes are committed to main in descriptive, separate commits. |
+
+### Interactive checks
+
+- On the partner profile, enter a wrong answer, then solve the three questions. Confirm the progress and completion message, and restart to return to the first question.
+- Refresh the news: the page fetches five headline links from The Daily, displays the latest refresh time, and handles failures gracefully without copying article text.
+- The chart is a dated, zero-based snapshot of five story URL dates and includes every intervening date. It is a native HTML chart, not a published Datawrapper embed. The live headlines fulfill the headlines-or-chart requirement.
+- Visit the [personal-site first draft](https://utkrishtsinghh213.github.io/my-website/about.html). Expand and collapse the learning details and view the planned project pages.
+- Open the [responsive preview](https://utkrishtsinghh213.github.io/my-website/responsive-test.html), select each page, and check widths from 320px to 1024px. The preview reports horizontal overflow and whether the 600px media rule is active. It is a browser-based check, not a physical phone test.
