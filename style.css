@@ -90,3 +90,43 @@ footer a { flex-shrink: 0; }
 }
 @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
 @media print { .wrap { width: 100%; } nav, .skip-link, footer a { display: none; } .hero, .article-layout { display: block; } figure, .quote, .side-card { break-inside: avoid; } }
+
+/* Homework 3: accessible interactive areas and responsive About page. */
+.hw3-section { margin: 0 0 32px; padding: 28px; border: 1px solid var(--line); border-top: 4px solid var(--accent); border-radius: 8px; background: var(--white); }
+.hw3-section h2 { margin: 0 0 12px; font-size: clamp(25px, 3vw, 32px); line-height: 1.2; }
+.hw3-section p { margin: 10px 0; }
+.hw3-section label { display: block; margin-bottom: 12px; }
+.quiz-controls { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; }
+.quiz-controls input { flex: 1 1 180px; min-width: 0; max-width: 100%; border: 1px solid var(--line); border-radius: 5px; background: var(--paper); color: var(--ink); padding: 12px; font: 16px var(--sans); }
+.hw3-section button, .about-page button { cursor: pointer; border: 0; border-radius: 5px; padding: 12px 18px; background: var(--accent-deep); color: white; font: 650 14px/1.4 var(--sans); }
+.hw3-section button:hover, .about-page button:hover { background: var(--accent); }
+.hw3-section button:disabled { opacity: .6; cursor: wait; }
+button:focus-visible, input:focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
+#quiz-feedback { min-height: 1.75em; font-weight: bold; }
+.quiz-correct { color: #21613a; }
+.quiz-try-again { color: var(--accent-deep); }
+#headlines { padding-left: 22px; margin: 8px 0 20px; }
+#headlines li { padding: 9px 0; overflow-wrap: anywhere; }
+.hw3-source { color: var(--muted); font: 13px/1.6 var(--sans); }
+.hw3-link { font: 700 15px/1.5 var(--sans); }
+.about-page { padding-block: 48px; }
+.about-intro { border-bottom: 2px solid var(--ink); padding-bottom: 25px; margin-bottom: 32px; }
+.about-intro h1 { margin: 0 0 16px; font-size: clamp(40px, 6vw, 76px); line-height: 1.05; letter-spacing: -.045em; font-weight: 400; }
+.about-intro p { max-width: 70ch; }
+.about-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; }
+.about-grid > section { padding: 22px; border: 1px solid var(--line); border-top: 3px solid var(--accent); border-radius: 6px; background: var(--white); }
+.about-grid h3 { margin: 0 0 8px; font: 700 20px/1.3 var(--serif); }
+.about-grid p { margin: 0; }
+#learning-details { padding: 15px 18px; border-left: 3px solid var(--accent); background: var(--soft); margin-top: 14px; }
+@media (max-width: 600px) {
+  .wrap { width: calc(100% - 32px); }
+  .masthead .wrap { flex-wrap: wrap; }
+  nav { flex-wrap: wrap; gap: 8px 18px; }
+  .hw3-section { padding: 18px; }
+  .quiz-controls { flex-direction: column; align-items: stretch; }
+  .quiz-controls input { flex: auto; width: 100%; }
+  .quiz-controls button { width: 100%; }
+  .about-page { padding-block: 28px; }
+  .about-grid { grid-template-columns: 1fr; gap: 12px; }
+  .about-grid > section { padding: 18px; }
+}
